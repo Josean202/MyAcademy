@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Organizar los cursos con MyAcademy, organizador académico universitario." name="description"/>
+<title>
+   MyAcademy | Organizar los cursos
+  </title>
+<link href="estilos.css" rel="stylesheet"/>
+<script defer="" src="app.js">
+</script>
+</head>
+<body>
+<header class="encabezado" id="arriba">
+<a class="marca" href="index.html">
+<figure class="logo-fig">
+<img alt="Logo de MyAcademy" height="42" src="imagenes/logo.svg" title="Identidad visual de MyAcademy" width="42"/>
+<figcaption>
+      Logo: MyAcademy
+     </figcaption>
+</figure>
+<span>
+     MyAcademy
+    </span>
+</a>
+<nav aria-label="Navegación principal">
+<a href="index.html">
+     Inicio
+    </a>
+<a href="calendario.html">
+     Calendario
+    </a>
+<a href="tareas.html">
+     Tareas
+    </a>
+<a aria-current="page" href="cursos.html">
+     Cursos
+    </a>
+<a href="agregar.html">
+     Agregar actividad
+    </a>
+<a href="autor.html">
+     Sobre el autor
+    </a>
+</nav>
+</header>
+<main>
+<section class="panel">
+<h1>
+     Mis cursos
+    </h1>
+<p>
+     Consulta tus cursos y sus actividades pendientes.
+    </p>
+<div class="funciones" id="cursos">
+</div>
+<h2>
+     Agregar curso
+    </h2>
+<form id="formCurso">
+<label for="nombreCurso">
+      Nombre del curso
+     </label>
+<input id="nombreCurso" maxlength="80" required=""/>
+<button class="boton" type="submit">
+      Guardar curso
+     </button>
+<p id="mensajeCurso" role="status">
+</p>
+</form>
+</section>
+<section class="panel">
+<h2>
+     Ejemplo de planificación semanal
+    </h2>
+<div class="tabla">
+<table>
+<caption>
+       Horario ilustrativo de estudio
+      </caption>
+<thead>
+<tr>
+<th scope="col">
+         Día
+        </th>
+<th scope="col">
+         Curso
+        </th>
+<th scope="col">
+         Tiempo
+        </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+         Lunes
+        </td>
+<td>
+         Matemáticas
+        </td>
+<td>
+         1 hora
+        </td>
+</tr>
+<tr>
+<td>
+         Miércoles
+        </td>
+<td>
+         Español
+        </td>
+<td>
+         1 hora
+        </td>
+</tr>
+<tr>
+<td>
+         Viernes
+        </td>
+<td>
+         Historia
+        </td>
+<td>
+         1 hora
+        </td>
+</tr>
+</tbody>
+<tfoot>
+<tr>
+<th colspan="2" scope="row">
+         Total
+        </th>
+<td>
+         3 horas
+        </td>
+</tr>
+</tfoot>
+</table>
+</div>
+</section>
+<section class="panel guia">
+<h2>Guía rápida de usuario</h2>
+
+<div class="guia-rapida"><div><h3>Cómo usar esta página</h3><ol><li>Consulta tus cursos y sus actividades pendientes.</li><li>Escribe el nombre de un curso nuevo y guárdalo.</li><li>Consulta la tabla de horario de ejemplo.</li></ol></div><figure class="ilustracion-guia"><img alt="Ilustración de Cursos" height="240" src="imagenes/cursos.svg" title="Organiza tus cursos" width="360"/><figcaption>Ilustración original de MyAcademy.</figcaption></figure></div><details class="contenido-academico"><summary>Leer más: información académica</summary><article>
+<h3>Información y contexto académico</h3>
+<p>
+      La página Cursos reúne las asignaturas que el estudiante utiliza para clasificar sus actividades. Cada tarjeta presenta el nombre de un curso y la cantidad de compromisos pendientes asociados. Esta información permite comparar la carga de trabajo entre materias y reconocer cuáles necesitan una revisión más detallada. Los cursos iniciales son ejemplos del prototipo y no representan una matrícula real. El estudiante puede añadir las asignaturas que necesita utilizar durante su semestre.
+     </p>
+<p>
+      Para registrar un curso nuevo, se escribe su nombre en el formulario correspondiente y se selecciona el botón de guardar. El sistema comprueba que el nombre no esté vacío y evita registrar duplicados aunque se utilicen mayúsculas o minúsculas diferentes. Conviene emplear nombres claros que permitan distinguir asignaturas parecidas. Por ejemplo, si se cursan dos materias de programación, se puede incluir el código oficial junto con el nombre para evitar confusiones al seleccionar el curso en el formulario de actividades.
+     </p>
+<p>
+      Una vez guardado, el curso aparece en la lista y queda disponible en Agregar actividad. Esta relación permite asociar cada tarea, examen, clase o evento con una asignatura concreta. Si se registra una actividad pendiente de un curso, el contador de su tarjeta aumenta. Cuando se completa o elimina esa actividad, el contador se actualiza al consultar nuevamente la página. El estudiante puede utilizar esta información para decidir qué asignaturas requieren más atención, sin interpretar el número de pendientes como una medida exacta de dificultad.
+     </p>
+<p>
+      La página incluye además una tabla de horario académico de ejemplo. Su propósito es ilustrar cómo se puede presentar información de clases mediante filas y columnas organizadas. La tabla cuenta con un título descriptivo, encabezados, cuerpo y pie, de modo que su estructura sea comprensible para los lectores de pantalla y otros usuarios. Los horarios mostrados son ilustrativos y no se modifican automáticamente cuando se registra un curso. Para conocer el horario real, se debe consultar la matrícula oficial de la universidad.
+     </p>
+<p>
+      Durante las primeras semanas del semestre, una estrategia práctica consiste en registrar las asignaturas antes de introducir las actividades. Así se evita tener que interrumpir el proceso de registro para añadir un curso que no aparece en el selector. Después, al recibir los prontuarios, se pueden identificar las evaluaciones y fechas importantes de cada materia. Los compromisos de largo plazo se incorporan al calendario, mientras que los trabajos cotidianos se revisan desde la sección Tareas.
+     </p>
+<p>
+      Esta versión permite añadir cursos, pero no incluye controles para renombrarlos o eliminarlos. Tampoco calcula calificaciones, créditos universitarios ni promedios académicos. Para comprobar su funcionamiento, se puede registrar un curso ficticio y verificar que aparece como opción al crear una actividad. Después se registra una tarea asociada y se observa el contador correspondiente. El almacenamiento local conserva estos datos en el navegador utilizado. La finalidad de Cursos es establecer una clasificación sencilla y consistente para las responsabilidades académicas, no sustituir los sistemas institucionales de matrícula. Una buena clasificación facilita encontrar información y comprender cómo se distribuye el trabajo entre las diferentes materias.
+     </p>
+<p>
+      Al escoger nombres para las asignaturas, es útil conservar una convención uniforme durante todo el semestre para reconocerlas fácilmente en las demás pantallas del organizador.
+     </p>
+</article></details><aside>
+<h3>
+      Referencias y créditos
+     </h3>
+<ul>
+<li>
+       Propuesta MyAcademy (2026), Josean Sepúlveda García. Documento académico y wireframe original.
+      </li>
+<li>
+<a href="https://developer.mozilla.org/es/docs/Web/API/Window/localStorage">
+        MDN Web Docs: almacenamiento local
+       </a>
+       (referencia técnica).
+      </li>
+<li>
+<a href="https://www.inter.edu/">
+        Universidad Interamericana de Puerto Rico
+       </a>
+       (portal institucional de consulta).
+      </li>
+</ul>
+<p>
+      Imagen: logo original suministrado con el proyecto MyAcademy. Texto explicativo original preparado para este prototipo.
+      Ilustraciones adicionales: gráficos vectoriales originales creados para este proyecto.</p>
+</aside>
+</section>
+</main>
+<footer>
+<p>
+    © 2026 Josean Sepúlveda García
+   </p>
+<p>
+    Universidad Interamericana de Puerto Rico · Recinto de Fajardo · COMP 2051
+   </p>
+<p>
+    Correo del autor:
+    <a href="mailto:josean0368@interfajardo.edu">
+     josean0368@interfajardo.edu
+    </a>
+</p>
+<p>
+<a href="#arriba">
+     Volver arriba ↑
+    </a>
+</p>
+</footer>
+</body>
+</html>

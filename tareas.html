@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Gestionar tareas con MyAcademy, organizador académico universitario." name="description"/>
+<title>
+   MyAcademy | Gestionar tareas
+  </title>
+<link href="estilos.css" rel="stylesheet"/>
+<script defer="" src="app.js">
+</script>
+</head>
+<body>
+<header class="encabezado" id="arriba">
+<a class="marca" href="index.html">
+<figure class="logo-fig">
+<img alt="Logo de MyAcademy" height="42" src="imagenes/logo.svg" title="Identidad visual de MyAcademy" width="42"/>
+<figcaption>
+      Logo: MyAcademy
+     </figcaption>
+</figure>
+<span>
+     MyAcademy
+    </span>
+</a>
+<nav aria-label="Navegación principal">
+<a href="index.html">
+     Inicio
+    </a>
+<a href="calendario.html">
+     Calendario
+    </a>
+<a aria-current="page" href="tareas.html">
+     Tareas
+    </a>
+<a href="cursos.html">
+     Cursos
+    </a>
+<a href="agregar.html">
+     Agregar actividad
+    </a>
+<a href="autor.html">
+     Sobre el autor
+    </a>
+</nav>
+</header>
+<main>
+<section class="panel">
+<h1>
+     Mis tareas y actividades
+    </h1>
+<p>
+     Marca tus actividades completadas o filtra por estado.
+    </p>
+<label for="filtro">
+     Mostrar
+    </label>
+<select id="filtro">
+<option value="todas">
+      Todas
+     </option>
+<option value="pendiente">
+      Pendientes
+     </option>
+<option value="completa">
+      Completadas
+     </option>
+</select>
+<div id="lista">
+</div>
+<a class="boton" href="agregar.html">
+     + Nueva actividad
+    </a>
+</section>
+<section class="panel guia">
+<h2>Guía rápida de usuario</h2>
+
+<div class="guia-rapida"><div><h3>Cómo usar esta página</h3><ol><li>Selecciona Todas, Pendientes o Completadas.</li><li>Pulsa Completar cuando termines una actividad.</li><li>Usa Marcar pendiente para reabrirla o Eliminar para borrarla.</li></ol></div><figure class="ilustracion-guia"><img alt="Ilustración de Tareas" height="240" src="imagenes/tareas.svg" title="Controla tus pendientes" width="360"/><figcaption>Ilustración original de MyAcademy.</figcaption></figure></div><details class="contenido-academico"><summary>Leer más: información académica</summary><article>
+<h3>Información y contexto académico</h3>
+<p>
+      La sección Tareas está dedicada al seguimiento de los compromisos registrados en MyAcademy. A diferencia del calendario, que organiza los datos por fecha, esta pantalla presenta una lista de actividades con su título, curso, tipo, fecha y estado. También muestra las notas cuando fueron incluidas en el formulario. Su finalidad es permitir que el estudiante revise el trabajo acumulado y actualice el progreso de cada compromiso sin perder de vista la información necesaria para realizarlo.
+     </p>
+<p>
+      El selector de filtros ofrece tres alternativas: todas las actividades, las pendientes y las completadas. La primera permite observar el conjunto de registros; la segunda ayuda a concentrarse en aquello que todavía requiere atención, y la tercera permite consultar lo que ya se terminó. Cambiar el filtro no borra información ni modifica el estado de las actividades. Solamente cambia los elementos que aparecen en la lista. Esto resulta útil cuando hay muchos compromisos de diferentes asignaturas durante el semestre.
+     </p>
+<p>
+      Cada actividad incluye un botón para marcarla como completada o devolverla al estado pendiente. Por ejemplo, después de entregar un informe, el estudiante puede seleccionar Completar y comprobar que el título aparece tachado. Si descubre que todavía falta enviar un archivo o corregir una sección, puede utilizar Marcar pendiente para reabrir el registro. El cambio se refleja también en el resumen de inicio. Conviene marcar una actividad como terminada únicamente después de verificar que se cumplieron sus requisitos.
+     </p>
+<p>
+      El botón Eliminar tiene una función distinta: retira el registro de la lista y del calendario. Antes de realizar esta acción, el sitio solicita confirmación. Se recomienda utilizarlo para compromisos cancelados, duplicados o introducidos por error, en lugar de eliminar sistemáticamente todo el trabajo terminado. Mantener algunos registros completados puede servir como referencia personal del progreso durante el semestre. Esta versión no cuenta con una papelera ni con una opción para recuperar una actividad eliminada.
+     </p>
+<p>
+      Para organizar una sesión de trabajo, se puede seleccionar el filtro de pendientes y revisar las fechas de entrega. Un estudiante que tenga una lectura breve, un examen y un proyecto grupal puede decidir comenzar por el compromiso más urgente o por el que necesita mayor preparación. MyAcademy no asigna prioridades automáticamente ni ordena las actividades según su dificultad. La decisión corresponde al estudiante, quien puede utilizar las notas para recordar materiales, instrucciones o pasos que necesita completar.
+     </p>
+<p>
+      Una prueba útil consiste en registrar una actividad ficticia, comprobar que aparece entre las pendientes, marcarla como completada y cambiar el filtro para localizarla. Después se puede reabrir y finalmente eliminar el ejemplo. Estas acciones permiten entender la diferencia entre modificar un estado y borrar un registro. Los cambios se guardan en el navegador y no se envían a los profesores. Completar una actividad en MyAcademy tampoco equivale a entregarla en la plataforma oficial del curso. La pantalla funciona como una lista personal de seguimiento y ayuda a mantener una rutina de trabajo consciente, organizada y verificable.
+     </p>
+<p>
+      Para trabajos grupales, las notas pueden indicar la parte asignada al estudiante y el material que debe preparar antes de la próxima reunión del equipo.
+     </p>
+</article></details><aside>
+<h3>
+      Referencias y créditos
+     </h3>
+<ul>
+<li>
+       Propuesta MyAcademy (2026), Josean Sepúlveda García. Documento académico y wireframe original.
+      </li>
+<li>
+<a href="https://developer.mozilla.org/es/docs/Web/API/Window/localStorage">
+        MDN Web Docs: almacenamiento local
+       </a>
+       (referencia técnica).
+      </li>
+<li>
+<a href="https://www.inter.edu/">
+        Universidad Interamericana de Puerto Rico
+       </a>
+       (portal institucional de consulta).
+      </li>
+</ul>
+<p>
+      Imagen: logo original suministrado con el proyecto MyAcademy. Texto explicativo original preparado para este prototipo.
+      Ilustraciones adicionales: gráficos vectoriales originales creados para este proyecto.</p>
+</aside>
+</section>
+</main>
+<footer>
+<p>
+    © 2026 Josean Sepúlveda García
+   </p>
+<p>
+    Universidad Interamericana de Puerto Rico · Recinto de Fajardo · COMP 2051
+   </p>
+<p>
+    Correo del autor:
+    <a href="mailto:josean0368@interfajardo.edu">
+     josean0368@interfajardo.edu
+    </a>
+</p>
+<p>
+<a href="#arriba">
+     Volver arriba ↑
+    </a>
+</p>
+</footer>
+</body>
+</html>

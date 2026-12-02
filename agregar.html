@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Registrar actividades con MyAcademy, organizador académico universitario." name="description"/>
+<title>
+   MyAcademy | Registrar actividades
+  </title>
+<link href="estilos.css" rel="stylesheet"/>
+<script defer="" src="app.js">
+</script>
+</head>
+<body>
+<header class="encabezado" id="arriba">
+<a class="marca" href="index.html">
+<figure class="logo-fig">
+<img alt="Logo de MyAcademy" height="42" src="imagenes/logo.svg" title="Identidad visual de MyAcademy" width="42"/>
+<figcaption>
+      Logo: MyAcademy
+     </figcaption>
+</figure>
+<span>
+     MyAcademy
+    </span>
+</a>
+<nav aria-label="Navegación principal">
+<a href="index.html">
+     Inicio
+    </a>
+<a href="calendario.html">
+     Calendario
+    </a>
+<a href="tareas.html">
+     Tareas
+    </a>
+<a href="cursos.html">
+     Cursos
+    </a>
+<a aria-current="page" href="agregar.html">
+     Agregar actividad
+    </a>
+<a href="autor.html">
+     Sobre el autor
+    </a>
+</nav>
+</header>
+<main>
+<section class="panel">
+<h1>
+     Agregar actividad
+    </h1>
+<p>
+     Registra una tarea, examen, clase o evento académico.
+    </p>
+<form id="formActividad">
+<label for="titulo">
+      Título
+     </label>
+<input id="titulo" maxlength="120" required=""/>
+<label for="tipo">
+      Tipo de actividad
+     </label>
+<select id="tipo">
+<option>
+       Tarea
+      </option>
+<option>
+       Examen
+      </option>
+<option>
+       Clase
+      </option>
+<option>
+       Evento
+      </option>
+</select>
+<label for="curso">
+      Curso
+     </label>
+<select id="curso" required="">
+</select>
+<label for="fecha">
+      Fecha
+     </label>
+<input id="fecha" required="" type="date"/>
+<label for="detalle">
+      Notas (opcional)
+     </label>
+<textarea id="detalle" maxlength="500" rows="4"></textarea>
+<button class="boton" type="submit">
+      Guardar actividad
+     </button>
+<p id="mensaje" role="status">
+</p>
+</form>
+</section>
+<section class="panel guia">
+<h2>Guía rápida de usuario</h2>
+
+<div class="guia-rapida"><div><h3>Cómo usar esta página</h3><ol><li>Escribe el título y selecciona el tipo y curso.</li><li>Elige la fecha y añade notas si las necesitas.</li><li>Pulsa Guardar actividad y consúltala en Tareas o Calendario.</li></ol></div><figure class="ilustracion-guia"><img alt="Ilustración de Agregar actividad" height="240" src="imagenes/agregar.svg" title="Registra tus compromisos" width="360"/><figcaption>Ilustración original de MyAcademy.</figcaption></figure></div><details class="contenido-academico"><summary>Leer más: información académica</summary><article>
+<h3>Información y contexto académico</h3>
+<p>
+      La pantalla Agregar actividad es el punto de entrada de los compromisos académicos en MyAcademy. Su formulario permite registrar una tarea, examen, clase o evento mediante campos específicos. Los datos introducidos se utilizan después en el resumen de inicio, la lista de tareas, el calendario y los contadores de cursos. Por esta razón, completar correctamente el formulario es fundamental para que las demás secciones presenten información útil y coherente.
+     </p>
+<p>
+      El primer campo solicita un título. Se recomienda escribir una descripción breve y concreta, como Entregar ensayo sobre literatura contemporánea, en lugar de utilizar solamente la palabra tarea. El selector de tipo permite distinguir entre una asignación, una evaluación, una clase y un evento. A continuación se selecciona el curso relacionado. Si la asignatura no aparece entre las opciones, es necesario registrarla primero en la página Cursos y regresar al formulario para continuar.
+     </p>
+<p>
+      La fecha debe corresponder al día en que ocurre el compromiso o vence la entrega. El formulario muestra inicialmente la fecha actual, pero se puede cambiar mediante el control de calendario del navegador. Es importante verificar este campo antes de guardar, especialmente cuando una actividad se anuncia con varias semanas de anticipación. Las notas son opcionales y permiten incluir instrucciones breves, materiales necesarios o aspectos que conviene recordar. No se deben introducir contraseñas, números de identificación ni otros datos confidenciales.
+     </p>
+<p>
+      Por ejemplo, para registrar un examen de Historia que se realizará el próximo jueves, se escribe un título que identifique la evaluación, se selecciona Examen como tipo, se elige Historia y se indica la fecha correspondiente. En las notas se pueden mencionar los capítulos que deben repasarse. Al presionar Guardar actividad, el sistema crea un registro pendiente. Si el almacenamiento funciona correctamente, aparece un mensaje de confirmación y el formulario se restablece para permitir introducir otro compromiso.
+     </p>
+<p>
+      El formulario utiliza controles HTML y JavaScript para verificar los datos. Los campos obligatorios deben completarse y el título no puede consistir únicamente en espacios. Los límites de longitud ayudan a mantener los registros manejables. Si el navegador no permite guardar la información permanentemente, el sitio presenta un aviso. Es recomendable comprobar el resultado en Tareas o Calendario antes de cerrar la página, sobre todo cuando se utiliza un equipo compartido o una sesión privada.
+     </p>
+<p>
+      Para practicar, se pueden crear tres actividades ficticias con tipos y fechas diferentes. Luego se consulta el calendario para confirmar que aparecen en los días seleccionados y se utiliza Tareas para cambiar su estado. Si se cometió un error al registrar una fecha o un curso, esta versión requiere eliminar el registro incorrecto y crear uno nuevo. No existe todavía una función de edición directa ni se adjuntan archivos. El formulario tampoco envía las actividades a una plataforma universitaria. Su objetivo es facilitar el registro personal de compromisos mediante un proceso breve, con campos claros y confirmación visible. Registrar la información tan pronto se recibe ayuda a mantener actualizado el organizador durante el semestre.
+     </p>
+<p>
+      Antes de guardar un segundo compromiso similar, conviene consultar la lista existente para evitar duplicados que podrían aumentar artificialmente los indicadores de actividades pendientes del inicio.
+     </p>
+</article></details><aside>
+<h3>
+      Referencias y créditos
+     </h3>
+<ul>
+<li>
+       Propuesta MyAcademy (2026), Josean Sepúlveda García. Documento académico y wireframe original.
+      </li>
+<li>
+<a href="https://developer.mozilla.org/es/docs/Web/API/Window/localStorage">
+        MDN Web Docs: almacenamiento local
+       </a>
+       (referencia técnica).
+      </li>
+<li>
+<a href="https://www.inter.edu/">
+        Universidad Interamericana de Puerto Rico
+       </a>
+       (portal institucional de consulta).
+      </li>
+</ul>
+<p>
+      Imagen: logo original suministrado con el proyecto MyAcademy. Texto explicativo original preparado para este prototipo.
+      Ilustraciones adicionales: gráficos vectoriales originales creados para este proyecto.</p>
+</aside>
+</section>
+</main>
+<footer>
+<p>
+    © 2026 Josean Sepúlveda García
+   </p>
+<p>
+    Universidad Interamericana de Puerto Rico · Recinto de Fajardo · COMP 2051
+   </p>
+<p>
+    Correo del autor:
+    <a href="mailto:josean0368@interfajardo.edu">
+     josean0368@interfajardo.edu
+    </a>
+</p>
+<p>
+<a href="#arriba">
+     Volver arriba ↑
+    </a>
+</p>
+</footer>
+</body>
+</html>

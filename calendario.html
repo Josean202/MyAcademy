@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Planificar con el calendario con MyAcademy, organizador académico universitario." name="description"/>
+<title>
+   MyAcademy | Planificar con el calendario
+  </title>
+<link href="estilos.css" rel="stylesheet"/>
+<script defer="" src="app.js">
+</script>
+</head>
+<body>
+<header class="encabezado" id="arriba">
+<a class="marca" href="index.html">
+<figure class="logo-fig">
+<img alt="Logo de MyAcademy" height="42" src="imagenes/logo.svg" title="Identidad visual de MyAcademy" width="42"/>
+<figcaption>
+      Logo: MyAcademy
+     </figcaption>
+</figure>
+<span>
+     MyAcademy
+    </span>
+</a>
+<nav aria-label="Navegación principal">
+<a href="index.html">
+     Inicio
+    </a>
+<a aria-current="page" href="calendario.html">
+     Calendario
+    </a>
+<a href="tareas.html">
+     Tareas
+    </a>
+<a href="cursos.html">
+     Cursos
+    </a>
+<a href="agregar.html">
+     Agregar actividad
+    </a>
+<a href="autor.html">
+     Sobre el autor
+    </a>
+</nav>
+</header>
+<main>
+<section class="panel">
+<h1>
+     Calendario académico
+    </h1>
+<p>
+     Selecciona una fecha para consultar sus actividades.
+    </p>
+<div class="barra">
+<button aria-label="Mes anterior" id="anterior" type="button">
+      ←
+     </button>
+<h2 id="mes">
+</h2>
+<button aria-label="Mes siguiente" id="siguiente" type="button">
+      →
+     </button>
+</div>
+<div class="cal" id="calendario">
+</div>
+<h2 id="fechaElegida">
+     Actividades
+    </h2>
+<div id="eventos">
+</div>
+</section>
+<section class="panel guia">
+<h2>Guía rápida de usuario</h2>
+
+<div class="guia-rapida"><div><h3>Cómo usar esta página</h3><ol><li>Usa las flechas para cambiar de mes.</li><li>Selecciona un día para ver sus actividades.</li><li>Consulta los detalles debajo del calendario.</li></ol></div><figure class="ilustracion-guia"><img alt="Ilustración de Calendario" height="240" src="imagenes/calendario.svg" title="Planifica tus fechas" width="360"/><figcaption>Ilustración original de MyAcademy.</figcaption></figure></div><details class="contenido-academico"><summary>Leer más: información académica</summary><article>
+<h3>Información y contexto académico</h3>
+<p>
+      El calendario académico presenta las actividades de MyAcademy dentro de una cuadrícula mensual. Cada columna corresponde a un día de la semana y cada botón numerado representa una fecha del mes seleccionado. Los controles de flecha permiten avanzar o retroceder entre meses. Cuando una fecha tiene registros, aparece una indicación de la cantidad de actividades asociadas. Esta distribución ayuda a reconocer visualmente los días ocupados y a localizar compromisos futuros sin recorrer una lista extensa.
+     </p>
+<p>
+      Para consultar un día específico, basta con seleccionar su número. Debajo de la cuadrícula aparece la fecha elegida junto con los títulos, tipos, cursos y estados de las actividades correspondientes. Si no existen registros, la página presenta un mensaje informativo. Esto no significa necesariamente que el estudiante esté libre ese día: solamente indica que todavía no ha registrado compromisos para esa fecha. Por eso es importante comparar periódicamente el calendario con el prontuario y los anuncios de cada profesor.
+     </p>
+<p>
+      Una aplicación práctica consiste en revisar el mes completo antes de organizar una semana de estudio. Supongamos que hay un examen de Matemáticas el martes, una presentación de Historia el jueves y una entrega de Español el viernes. Al registrar esas tres fechas, el estudiante puede reconocer que necesita distribuir su preparación con anticipación. Puede reservar el lunes para repasar ejercicios, dedicar parte del miércoles a ensayar la presentación y comenzar el trabajo escrito antes de que coincidan las evaluaciones.
+     </p>
+<p>
+      El calendario también permite consultar meses anteriores y posteriores. Al avanzar hacia el próximo mes, el estudiante puede identificar fechas de proyectos que requieren preparación a largo plazo. Al regresar a un mes anterior, puede revisar actividades que ya estaban registradas. La herramienta no elimina automáticamente los compromisos cuando pasa su fecha, de modo que conviene consultar su estado antes de interpretar una actividad antigua como trabajo pendiente. Para cambiar ese estado se utiliza la sección Tareas.
+     </p>
+<p>
+      Cuando se anuncia una fecha nueva, se debe utilizar Agregar actividad para incorporarla al calendario. Si una fecha registrada cambia, esta versión permite eliminar el registro anterior desde Tareas y crear otro con la información correcta. No existe un control de edición directa dentro de la cuadrícula. Tampoco se generan recordatorios automáticos ni se envían notificaciones al teléfono. Estas limitaciones son importantes al decidir cómo complementar el calendario con otras herramientas personales de planificación.
+     </p>
+<p>
+      Para comprobar el funcionamiento, se pueden registrar dos actividades de prueba en una misma fecha y una tercera en otro mes. Después se seleccionan ambos días y se verifica que la cantidad indicada y los detalles coincidan. También se pueden utilizar las flechas para comprobar el cambio de mes y regresar a la fecha inicial. Los registros permanecen en el almacenamiento local del navegador, siempre que se conserve la información del sitio. La utilidad de esta pantalla depende de que las fechas introducidas sean correctas y de que el estudiante mantenga una rutina de consulta. Una vista mensual bien organizada facilita anticipar períodos de mayor carga académica.
+     </p>
+<p>
+      Al preparar un proyecto grupal, también es posible registrar la fecha de una reunión como evento y distinguirla de la entrega final mediante títulos diferentes.
+     </p>
+</article></details><aside>
+<h3>
+      Referencias y créditos
+     </h3>
+<ul>
+<li>
+       Propuesta MyAcademy (2026), Josean Sepúlveda García. Documento académico y wireframe original.
+      </li>
+<li>
+<a href="https://developer.mozilla.org/es/docs/Web/API/Window/localStorage">
+        MDN Web Docs: almacenamiento local
+       </a>
+       (referencia técnica).
+      </li>
+<li>
+<a href="https://www.inter.edu/">
+        Universidad Interamericana de Puerto Rico
+       </a>
+       (portal institucional de consulta).
+      </li>
+</ul>
+<p>
+      Imagen: logo original suministrado con el proyecto MyAcademy. Texto explicativo original preparado para este prototipo.
+      Ilustraciones adicionales: gráficos vectoriales originales creados para este proyecto.</p>
+</aside>
+</section>
+</main>
+<footer>
+<p>
+    © 2026 Josean Sepúlveda García
+   </p>
+<p>
+    Universidad Interamericana de Puerto Rico · Recinto de Fajardo · COMP 2051
+   </p>
+<p>
+    Correo del autor:
+    <a href="mailto:josean0368@interfajardo.edu">
+     josean0368@interfajardo.edu
+    </a>
+</p>
+<p>
+<a href="#arriba">
+     Volver arriba ↑
+    </a>
+</p>
+</footer>
+</body>
+</html>
