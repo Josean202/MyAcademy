@@ -1,3 +1,4 @@
+/* jshint esversion: 11, browser: true, globalstrict: true */
 'use strict';
 // Datos locales: los ejemplos iniciales se crean una sola vez.
 const $ = id => document.getElementById(id);
@@ -69,7 +70,11 @@ if ($('calendario')) {
     let mes = new Date();
     mes.setDate(1);
     let elegida = fechaLocal();
-    function render() { const y = mes.getFullYear(), m = mes.getMonth(), cal = $('calendario'); $('mes').textContent = mes.toLocaleDateString('es-PR', { month: 'long', year: 'numeric' }); cal.replaceChildren(); ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'].forEach(d => cal.append(nodo('strong', d))); for (let i = 0; i < mes.getDay(); i++)
+  const seleccionarFecha = f => () => {
+    elegida = f;
+    render();
+};
+    const render = function () { const y = mes.getFullYear(), m = mes.getMonth(), cal = $('calendario'); $('mes').textContent = mes.toLocaleDateString('es-PR', { month: 'long', year: 'numeric' }); cal.replaceChildren(); ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'].forEach(d => cal.append(nodo('strong', d))); for (let i = 0; i < mes.getDay(); i++)
         cal.append(nodo('span', '')); for (let d = 1; d <= new Date(y, m + 1, 0).getDate(); d++) {
         const f = fechaLocal(new Date(y, m, d)), b = nodo('button', d);
         b.type = 'button';
@@ -78,10 +83,11 @@ if ($('calendario')) {
         b.setAttribute('aria-label', `${f}, ${n} actividades`);
         if (n)
             b.append(nodo('small', `${n} act.`));
-        b.onclick = () => { elegida = f; render(); };
+            b.onclick = seleccionarFecha(f);
+          
         cal.append(b);
-    } $('fechaElegida').textContent = 'Actividades · ' + elegida; mostrar($('eventos'), datos.actividades.filter(a => a.fecha === elegida)); }
-    function mover(n) { mes.setMonth(mes.getMonth() + n); elegida = fechaLocal(mes); render(); }
+    } ('fechaElegida').textContent = 'Actividades · ' + elegida; mostrar($('eventos'), datos.actividades.filter(a => a.fecha === elegida)); };
+    const mover = function (n) { mes.setMonth(mes.getMonth() + n); elegida = fechaLocal(mes); render(); };
     $('anterior').onclick = () => mover(-1);
     $('siguiente').onclick = () => mover(1);
     render();
